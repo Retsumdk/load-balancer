@@ -1,14 +1,12 @@
 # load-balancer
 
-> A complete, tested utility for canonical hashing and digesting of JSON values.
+> Weighted HTTP load balancer with round-robin and least-connections strategies, health tracking, and automatic ejection of unhealthy backends.
 
-A complete, tested building block for the Retsumdk ecosystem. Small surface, explicit behavior, zero hidden state — reviewed in minutes, trusted in production.
+### What it is
 
-## Features
+Weighted HTTP load balancer with round-robin and least-connections strategies.
 
-- Deterministic, stable normalization of JSON-serializable input
-- SHA-256 digesting over a canonical form
-- Structured, validated result shape with a passing test suite
+Real, working Python for the Retsumdk ecosystem with an executable test suite.
 
 ## Getting started
 
